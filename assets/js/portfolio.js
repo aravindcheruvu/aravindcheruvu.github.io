@@ -36,17 +36,9 @@
   }
 
   function initTheme() {
-    var current = getStoredTheme() ||
-      (document.documentElement.getAttribute("data-theme") || "dark");
-    applyTheme(current);
-
-    var btn = document.getElementById("themeToggle");
-    if (!btn) return;
-    btn.addEventListener("click", function () {
-      var next = (document.documentElement.getAttribute("data-theme") === "dark") ? "light" : "dark";
-      applyTheme(next);
-      setStoredTheme(next);
-    });
+    // Site is light-only (white background); ignore any previously stored preference.
+    try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
+    document.documentElement.setAttribute("data-theme", "light");
   }
 
   function initMobileNav() {
