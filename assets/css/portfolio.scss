@@ -330,6 +330,15 @@ code {
   gap: 64px;
   align-items: center;
 }
+
+.hero-about {
+  position: relative;
+  z-index: 1;
+  margin-top: 36px;
+}
+.hero-about .about-prose {
+  max-width: 75ch;
+}
 @media (max-width: 880px) {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
 }
