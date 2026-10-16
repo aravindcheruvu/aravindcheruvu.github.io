@@ -12,7 +12,7 @@ site_theme               : "default"
 title                    : "Aravind Cheruvu"
 title_separator          : "-"
 name                     : &name "Aravind Cheruvu"
-description              : &description "Aravind Cheruvu - PhD in Computer Science from Virginia Tech, incoming Postdoctoral ML Research Scientist at HPE Labs. Research in security and generative AI, LLMs, and conversational AI."
+description              : &description "Aravind Cheruvu - PhD in Computer Science from Virginia Tech, Postdoctoral ML Research Scientist at HPE Labs. Research in security and generative AI, LLMs, and conversational AI."
 url                      : https://aravindcheruvu.github.io
 baseurl                  : ""
 repository               : "aravindcheruvu/aravindcheruvu.github.io"
@@ -23,9 +23,9 @@ author:
   avatar           : "pic.jpg"
   name             : "Aravind Cheruvu"
   pronouns         : # example: "he/him"  
-  bio              : "PhD in Computer Science, Virginia Tech. Incoming Postdoctoral ML Research Scientist at HPE Labs."
-  location         : "Blacksburg, VA"
-  employer         : "HPE Labs (incoming)"
+  bio              : "PhD in Computer Science, Virginia Tech. Postdoctoral ML Research Scientist at HPE Labs."
+  location         : "San Jose, CA"
+  employer         : "HPE Labs"
   uri              : # URL
   email            : "acheruvu@vt.edu" 
 
