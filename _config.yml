@@ -20,7 +20,7 @@ repository               : "aravindcheruvu/aravindcheruvu.github.io"
 # Site Author - The following control what appear as part of the author content on the side bar.
 author:
   # Biographic information
-  avatar           : "pic.jpg"
+  avatar           : "headshot.jpg"
   name             : "Aravind Cheruvu"
   pronouns         : # example: "he/him"  
   bio              : "PhD in Computer Science, Virginia Tech. Postdoctoral ML Research Scientist at HPE Labs."
